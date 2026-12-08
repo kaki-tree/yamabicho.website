@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://kaki-tree.github.io/yamabicho.website/sitemap.xml
