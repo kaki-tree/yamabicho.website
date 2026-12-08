@@ -1,0 +1,4 @@
+url: https://kaki-tree.github.io
+baseurl: /yamabicho.website
+exclude:
+  - README.md
