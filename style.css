@@ -42,6 +42,11 @@ a {
   padding: 25px 6.5%;
 }
 
+.site-header .wordmark {
+  font-family: "DM Sans", sans-serif;
+  white-space: nowrap;
+}
+
 .wordmark {
   align-items: center;
   color: var(--green);
@@ -476,12 +481,8 @@ nav a:focus-visible,
     font-size: 11px;
   }
 
-  nav {
-    gap: 14px;
-  }
-
-  nav a {
-    font-size: 10px;
+  .site-header nav {
+    display: none;
   }
 
   .hero {
@@ -540,18 +541,6 @@ nav a:focus-visible,
 }
 
 @media (max-width: 400px) {
-  .site-header {
-    align-items: flex-start;
-    flex-direction: column;
-    gap: 10px;
-  }
-
-  nav {
-    gap: 6px 12px;
-    flex-wrap: wrap;
-    width: 100%;
-  }
-
   .desktop-break {
     display: none;
   }
