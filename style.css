@@ -315,10 +315,14 @@ nav a:focus-visible,
   margin: 0 0 17px;
 }
 
-.intro > p:last-child {
+.intro > p:not(.eyebrow) {
   color: var(--muted);
   font-size: 13px;
   margin: 0;
+}
+
+.intro > p:not(.eyebrow) + p {
+  margin-top: 16px;
 }
 
 .features {
@@ -383,6 +387,15 @@ nav a:focus-visible,
 .feature-icon-history {
   background: #e4dfe8;
   color: #78688a;
+}
+
+.feature-label {
+  color: var(--green);
+  display: block;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: .08em;
+  margin: -10px 0 5px;
 }
 
 .feature-card h3 {
