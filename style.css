@@ -1,3 +1,14 @@
+@font-face {
+  font-family: "DM Sans";
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url("fonts/dm-sans-latin-var.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA,
+    U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191,
+    U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
 :root {
   color-scheme: light;
   --paper: #f6f4ee;
@@ -6,7 +17,8 @@
   --green: #345e4a;
   --light-green: #dce7d9;
   --line: #dcded5;
-  --font-sans: "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Yu Gothic", Meiryo, sans-serif;
+  --font-sans: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP",
+    "Noto Sans CJK JP", "Yu Gothic Medium", "Yu Gothic", Meiryo, sans-serif;
 }
 
 * {
@@ -154,7 +166,7 @@ nav a:focus-visible,
 
 .hero h1 {
   font-size: clamp(32px, 4vw, 48px);
-  font-weight: 600;
+  font-weight: 700;
   letter-spacing: .04em;
   line-height: 1.55;
   margin: 0 0 18px;
@@ -263,7 +275,7 @@ nav a:focus-visible,
 .note-date {
   color: var(--green);
   font-size: 11px;
-  font-weight: 600;
+  font-weight: 700;
   margin-bottom: 18px;
 }
 
@@ -309,7 +321,7 @@ nav a:focus-visible,
 .section-heading h2,
 .closing h2 {
   font-size: clamp(25px, 3vw, 36px);
-  font-weight: 500;
+  font-weight: 400;
   letter-spacing: .04em;
   line-height: 1.8;
   margin: 0 0 17px;
@@ -393,14 +405,14 @@ nav a:focus-visible,
   color: var(--green);
   display: block;
   font-size: 13px;
-  font-weight: 600;
+  font-weight: 700;
   letter-spacing: .08em;
   margin: -10px 0 5px;
 }
 
 .feature-card h3 {
   font-size: 15px;
-  font-weight: 600;
+  font-weight: 700;
   margin: 0 0 8px;
 }
 
@@ -467,7 +479,7 @@ nav a:focus-visible,
 
 .policy-heading h1 {
   font-size: clamp(28px, 4vw, 40px);
-  font-weight: 600;
+  font-weight: 700;
   letter-spacing: .03em;
   margin: 0 0 10px;
 }
@@ -490,7 +502,7 @@ nav a:focus-visible,
 .policy-content h2 {
   border-left: 3px solid #829a83;
   font-size: 17px;
-  font-weight: 600;
+  font-weight: 700;
   margin: 0 0 9px;
   padding-left: 12px;
 }
