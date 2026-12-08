@@ -20,9 +20,7 @@
   <title>{{ page.title | escape }}</title>
   <link rel="canonical" href="{{ page.canonical_url }}">
   <link rel="icon" type="image/png" href="{{ site.baseurl }}/mr-hikoyama.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;700&amp;family=Noto+Sans+JP:wght@400;500;600;700&amp;display=swap">
+  <link rel="preload" href="{{ site.baseurl }}/fonts/dm-sans-latin-var.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="{{ site.baseurl }}/style.css">
   {% if page.homepage %}
   <script type="application/ld+json">
