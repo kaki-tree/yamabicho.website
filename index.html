@@ -6,11 +6,27 @@
   <meta name="theme-color" content="#f6f4ee">
   <meta name="description" content="今の気持ちや気づきを未来の自分へ。Yamabichoは、自分と対話するように記録を残せるアプリです。">
   <meta name="google-site-verification" content="iqtJTtxWyLfvYxULZCeF5loKLw1sjF0bx6wOtaR5Gpc" />
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Yamabicho">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:title" content="Yamabicho — 未来の自分に、今日を届ける">
+  <meta property="og:description" content="今の気持ちや気づきを未来の自分へ。Yamabichoは、自分と対話するように記録を残せるアプリです。">
+  <meta property="og:url" content="https://kaki-tree.github.io/yamabicho.website/">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@Yamabichoapp">
   <title>Yamabicho — 未来の自分に、今日を届ける</title>
+  <link rel="canonical" href="https://kaki-tree.github.io/yamabicho.website/">
   <link rel="icon" type="image/png" href="mr-hikoyama.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;700&amp;family=Noto+Sans+JP:wght@400;500;600;700&amp;display=swap">
   <link rel="stylesheet" href="style.css">
+  <script type="application/ld+json">
+    {"@context":"https://schema.org","@type":"MobileApplication","name":"Yamabicho","operatingSystem":"Android","applicationCategory":"LifestyleApplication"}
+  </script>
 </head>
 <body>
+  <a class="skip-link" href="#main">本文へスキップ</a>
   <header class="site-header">
     <a class="wordmark" href="./" aria-label="Yamabicho ホーム">Yamabicho</a>
     <nav aria-label="メインナビゲーション">
@@ -22,13 +38,17 @@
     </nav>
   </header>
 
-  <main>
-    <section class="hero" id="about">
+  <main id="main">
+    <section class="hero">
       <div class="hero-copy">
         <p class="eyebrow">REMEMBER YOUR MOMENTS</p>
-        <h1>未来の自分に、<br>今日を届ける。</h1>
-        <p class="hero-lead">今の気持ちや気づき、覚えていてほしいことを、未来の自分へ。<br>Yamabichoは、自分と対話するように<br class="desktop-break">記録を残せるアプリです。</p>
-        <a class="button" href="mailto:yamabicho.support@gmail.com">お問い合わせ <span aria-hidden="true">↗</span></a>
+        <h1><span class="hero-phrase">未来の自分に、</span><br>今日を届ける。</h1>
+        <p class="hero-lead">今の気持ちや気づき、覚えていてほしいことを、未来の自分へ。Yamabichoは、自分と対話するように記録を残せるアプリです。</p>
+        <div class="hero-actions">
+          <!-- 公開後、このバッジを https://play.google.com/store/apps/details?id=com.company.yamabicho へのリンクに差し替える。 -->
+          <span class="button button-badge">Android版 近日公開</span>
+          <a class="button button-secondary" href="mailto:yamabicho.support@gmail.com">お問い合わせ <span aria-hidden="true">↗</span></a>
+        </div>
       </div>
       <div class="hero-art" aria-hidden="true">
         <div class="sun"></div>
@@ -47,7 +67,7 @@
     <section class="intro section-wrap">
       <p class="eyebrow">A LITTLE NOTE TO YOUR FUTURE</p>
       <h2>今の自分と対話するように。</h2>
-      <p>今の気持ちや気づきを、未来の日付を指定して自分宛てに届ける。<br class="desktop-break">過去の自分が残した言葉を、振り返りや新たな気づきのきっかけに。</p>
+      <p>今の気持ちや気づきを、未来の日付を指定して自分宛てに届ける。過去の自分が残した言葉を、振り返りや新たな気づきのきっかけに。</p>
     </section>
 
     <section class="features section-wrap" id="features">
@@ -55,26 +75,26 @@
         <p class="eyebrow">WHAT YOU CAN DO</p>
         <h2>思い出を、つないでいく。</h2>
       </div>
-      <div class="feature-grid">
-        <article class="feature-card">
-          <span class="feature-number">01</span>
-          <div class="feature-icon icon-bell" aria-hidden="true">↗</div>
+      <ul class="feature-grid">
+        <li class="feature-card">
+          <span class="feature-number" aria-hidden="true">01</span>
+          <div class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 19 19 5M8 5h11v11"/></svg></div>
           <h3>未来の自分に送る</h3>
           <p>今の気持ちや気づき、覚えていてほしいことを、未来の日付を指定して自分宛てに届けます。</p>
-        </article>
-        <article class="feature-card">
-          <span class="feature-number">02</span>
-          <div class="feature-icon icon-journal" aria-hidden="true">✳</div>
+        </li>
+        <li class="feature-card">
+          <span class="feature-number" aria-hidden="true">02</span>
+          <div class="feature-icon feature-icon-record" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 3v18M3 12h18M5.6 5.6l12.8 12.8M18.4 5.6 5.6 18.4"/></svg></div>
           <h3>今の自分を記録する</h3>
           <p>通知にリアクションし、タイトル・カテゴリ・画像・文章でそのときの自分を記録できます。</p>
-        </article>
-        <article class="feature-card">
-          <span class="feature-number">03</span>
-          <div class="feature-icon icon-list" aria-hidden="true">≋</div>
+        </li>
+        <li class="feature-card">
+          <span class="feature-number" aria-hidden="true">03</span>
+          <div class="feature-icon feature-icon-history" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 7c4-3 6 3 10 0s6 0 6 0M4 12c4-3 6 3 10 0s6 0 6 0M4 17c4-3 6 3 10 0s6 0 6 0"/></svg></div>
           <h3>過去の自分から受け取る</h3>
           <p>これまでの通知や記録を一覧で見返し、過去の自分が残した言葉を振り返れます。</p>
-        </article>
-      </div>
+        </li>
+      </ul>
     </section>
 
     <section class="closing">
@@ -91,8 +111,8 @@
       <a href="terms.html">利用規約</a>
       <a href="account-deletion.html">アカウント削除</a>
       <a href="mailto:yamabicho.support@gmail.com">お問い合わせ</a>
-      <a href="https://x.com/Yamabichoapp" target="_blank" rel="noopener noreferrer">Twitter</a>
-      <a href="https://www.instagram.com/kaki_tree12/?utm_source=ig_web_button_share_sheet" target="_blank" rel="noopener noreferrer">Instagram</a>
+      <a href="https://x.com/Yamabichoapp" target="_blank" rel="noopener noreferrer">X<span class="visually-hidden">（新しいタブで開きます）</span></a>
+      <a href="https://www.instagram.com/kaki_tree12/?utm_source=ig_web_button_share_sheet" target="_blank" rel="noopener noreferrer">Instagram<span class="visually-hidden">（新しいタブで開きます）</span></a>
     </div>
     <small>© 2026 kaki-tree</small>
   </footer>
