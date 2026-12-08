@@ -252,7 +252,7 @@ nav a:focus-visible,
 }
 
 .mountain-front {
-  background: #5e8068;
+  background: #526f59;
   height: 188px;
   left: 25%;
   width: 100%;
@@ -292,7 +292,7 @@ nav a:focus-visible,
 
 .note-stamp {
   align-self: flex-end;
-  color: #a4714b;
+  color: #8c5a35;
   font-size: 10px;
   margin-top: 5px;
 }
@@ -365,7 +365,7 @@ nav a:focus-visible,
 }
 
 .feature-number {
-  color: #96a195;
+  color: #606b62;
   font-family: "DM Sans", sans-serif;
   font-size: 10px;
   letter-spacing: .1em;
