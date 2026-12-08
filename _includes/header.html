@@ -1,0 +1,10 @@
+<header class="site-header">
+  <a class="wordmark" href="{{ site.baseurl }}/" aria-label="Yamabicho ホーム">Yamabicho</a>
+  <nav aria-label="メインナビゲーション">
+    <a href="{{ site.baseurl }}/"{% if page.permalink == '/index.html' %} aria-current="page"{% endif %}>ホーム</a>
+    <a href="{{ site.baseurl }}/privacy.html"{% if page.permalink == '/privacy.html' %} aria-current="page"{% endif %}>プライバシーポリシー</a>
+    <a href="{{ site.baseurl }}/terms.html"{% if page.permalink == '/terms.html' %} aria-current="page"{% endif %}>利用規約</a>
+    <a href="{{ site.baseurl }}/account-deletion.html"{% if page.permalink == '/account-deletion.html' %} aria-current="page"{% endif %}>アカウント削除</a>
+    <a href="mailto:yamabicho.support@gmail.com">お問い合わせ</a>
+  </nav>
+</header>

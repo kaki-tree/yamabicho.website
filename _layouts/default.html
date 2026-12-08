@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f4ee">
+  <meta name="description" content="{{ page.description | escape }}">
+  {% if page.noindex %}<meta name="robots" content="noindex">{% endif %}
+  {% if page.homepage %}
+  <meta name="google-site-verification" content="iqtJTtxWyLfvYxULZCeF5loKLw1sjF0bx6wOtaR5Gpc">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Yamabicho">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:title" content="{{ page.title | escape }}">
+  <meta property="og:description" content="{{ page.description | escape }}">
+  <meta property="og:url" content="{{ page.canonical_url }}">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@Yamabichoapp">
+  {% endif %}
+  <title>{{ page.title | escape }}</title>
+  <link rel="canonical" href="{{ page.canonical_url }}">
+  <link rel="icon" type="image/png" href="{{ site.baseurl }}/mr-hikoyama.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;700&amp;family=Noto+Sans+JP:wght@400;500;600;700&amp;display=swap">
+  <link rel="stylesheet" href="{{ site.baseurl }}/style.css">
+  {% if page.homepage %}
+  <script type="application/ld+json">
+    {"@context":"https://schema.org","@type":"MobileApplication","name":"Yamabicho","operatingSystem":"Android","applicationCategory":"LifestyleApplication"}
+  </script>
+  {% endif %}
+</head>
+<body>
+  <a class="skip-link" href="#main">本文へスキップ</a>
+  {% include header.html %}
+  <main id="main"{% if page.main_class %} class="{{ page.main_class }}"{% endif %}>
+    {{ content }}
+  </main>
+  {% include footer.html %}
+</body>
+</html>
