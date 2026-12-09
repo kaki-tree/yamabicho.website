@@ -547,6 +547,133 @@ nav a:focus-visible,
   text-decoration: none;
 }
 
+.contact-form {
+  margin: 0 auto;
+  max-width: 680px;
+}
+
+.contact-field {
+  margin: 0 0 25px;
+}
+
+.contact-form fieldset {
+  border: 0;
+  padding: 0;
+}
+
+.contact-form legend,
+.contact-form label {
+  display: block;
+  font-size: 13px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.contact-required {
+  color: #8c5a35;
+  font-size: 11px;
+  font-weight: 400;
+  margin-left: 5px;
+}
+
+.contact-choice-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 24px;
+}
+
+.contact-choice {
+  align-items: center;
+  display: inline-flex !important;
+  font-weight: 400 !important;
+  gap: 8px;
+  margin: 0 !important;
+  min-height: 44px;
+}
+
+.contact-choice input {
+  accent-color: var(--green);
+  height: 18px;
+  margin: 0;
+  width: 18px;
+}
+
+.contact-form input[type="text"],
+.contact-form select,
+.contact-form textarea {
+  background: #fffefa;
+  border: 1px solid #c9cec4;
+  border-radius: 4px;
+  color: var(--ink);
+  font: inherit;
+  font-size: 14px;
+  line-height: 1.8;
+  padding: 10px 12px;
+  width: 100%;
+}
+
+.contact-form input[type="text"],
+.contact-form select {
+  min-height: 48px;
+}
+
+.contact-form textarea {
+  min-height: 230px;
+  resize: vertical;
+}
+
+.contact-form input:focus-visible,
+.contact-form select:focus-visible,
+.contact-form textarea:focus-visible {
+  outline: 2px solid var(--green);
+  outline-offset: 2px;
+}
+
+.contact-form [hidden] {
+  display: none;
+}
+
+.contact-hint,
+.contact-count {
+  color: var(--muted);
+  font-size: 12px;
+  margin: 0 0 8px;
+}
+
+.contact-count {
+  margin: 5px 0 0;
+  text-align: right;
+}
+
+.contact-submit {
+  border: 0;
+  cursor: pointer;
+  font-family: var(--font-sans);
+  margin-top: 2px;
+}
+
+.contact-submit:hover {
+  background: #244332;
+}
+
+.contact-status {
+  color: var(--muted);
+  font-size: 13px;
+  margin: 12px 0 0;
+}
+
+.contact-fallback {
+  color: var(--muted);
+  font-size: 13px;
+  margin: 35px auto 0;
+  max-width: 680px;
+}
+
+.contact-fallback a {
+  color: var(--green);
+  text-underline-offset: 3px;
+}
+
 @media (min-width: 721px) and (max-width: 950px) {
   .site-header {
     gap: 12px;
